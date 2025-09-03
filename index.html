@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Google Clone</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="animate" id="virtualAssistant"></div>
+        <div class="google-main-container">
+            <div class="top-nav">
+                <ul>
+                    <li><button class="dark-mode-toggle" onclick="toggleDarkMode()">Toggle Dark Mode</button></li>
+                    <li><button class="signbtn"><i class="fa fa-user"></i> SIGN IN</button></li>
+                </ul>
+            </div>
+            <div class="main">
+                <div class="logo-container">
+                    <div class="logo">
+                        <img src="https://i.postimg.cc/QCFhZpz3/google-logo.png" alt="Google Logo">
+                    </div>
+                    <div class="search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="searchInput" placeholder="Search...">
+                        <img id="microphone" src="https://i.postimg.cc/7YTwBn71/mic.png" onclick="toggleVoiceSearch()">
+                    </div>
+                </div>
+            </div>
+            <div class="results-container" id="results"></div>
+            <div class="status-message" id="statusMessage"></div>
+            <div class="footer">
+                <ul class="left-footer">
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Advertising</a></li>
+                    <li><a href="#">Business</a></li>
+                    <li><a href="#">How Search Works</a></li>
+                </ul>
+                <ul class="right-footer">
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Terms</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
